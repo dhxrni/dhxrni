@@ -26,6 +26,7 @@
 
 | Project | Tech | Status |
 |---|---|---|
+| [PatchFlow](https://github.com/dhxrni/PatchFlow) | Spring Boot 3 · React · PostgreSQL · Docker | Complete |
 | [PDF RAG Chatbot](#) | LangChain · ChromaDB · HuggingFace | In progress |
 | [Crop Disease Detection](#) | Python · CNN · FastAPI | Complete |
 | [Blockchain Voting System](#) | Solidity · Web3 | Complete |
