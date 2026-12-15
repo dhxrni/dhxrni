@@ -1,4 +1,5 @@
 
+<div align="center">
 
 <img src="hero.gif" width="70%" alt="Dark academia: candle and book" />
 
