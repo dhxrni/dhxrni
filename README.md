@@ -135,7 +135,6 @@ Dehradun, India · Open to AI / ML Engineer roles
 | | |
 | :-- | :-- |
 | 📚 **Reading** | Novels, literary fiction, essays. I read to understand people, which turns out to be useful for building things people use. |
-| 🎨 **Art** | Always looking, sometimes sketching. Composition and constraints are the same problem in code and on canvas. |
 | ✍️ **Literature** | Good prose and good code share a rule: every line has to earn its place. |
 
 </div>
