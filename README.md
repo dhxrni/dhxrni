@@ -3,8 +3,7 @@
 
 <div align="center">
 
-<!-- 👉 Put your gif at assets/hero.gif in this repo before pushing -->
-<img src="https://tenor.com/en-GB/view/dark-academia-banner-gif-6609222997018765214" width="80%" alt="Hi, I'm Shivansh" />
+<img src="hero.gif" width="80%" alt="Hi, I'm Shivansh" />
 
 <br/>
 
@@ -14,7 +13,7 @@
 
 <br/><br/>
 
- Java developer, relapsing into AI, ink and paperbacks 🕯️  <br/>
+Java developer, relapsing into AI, ink and paperbacks 🕯️<br/>
 Dehradun, India · Open to AI / ML Engineer roles
 
 <br/>
@@ -42,7 +41,7 @@ Dehradun, India · Open to AI / ML Engineer roles
 | :-- | :-- |
 | 💼 **Working on** | RAG pipelines, GenAI apps and ML systems that actually ship |
 | 🌱 **Learning** | PyTorch, LLM engineering, MLOps (Docker, MLflow, CI/CD) |
-| 💬 **Ask me about** | Books, literature, art,philosophy, and why my TBR pile grows faster than my reading speed |
+| 💬 **Ask me about** | Books, literature, art, philosophy, and why my TBR pile grows faster than my reading speed |
 | ⚡ **Fun fact** | My to-read list is a producer-consumer problem where the consumer keeps going on strike 🧵 |
 
 </div>
@@ -141,12 +140,9 @@ Dehradun, India · Open to AI / ML Engineer roles
 | 🎨 **Art** | Always looking, sometimes sketching. Composition and constraints are the same problem in code and on canvas. |
 | ✍️ **Literature** | Good prose and good code share a rule: every line has to earn its place. |
 
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0b10,50:6b1e34,100:0d0b10&height=3&section=header" />
-
-
 
 <br/>
 
