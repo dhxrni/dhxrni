@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="hero.gif" width="80%" alt="Hi, I'm Shivansh" />
+<img src="https://tenor.com/en-GB/view/dark-academia-banner-gif-6609222997018765214" width="80%" alt="Hi, I'm Shivansh" />
 
 <br/>
 
