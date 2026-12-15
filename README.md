@@ -1,7 +1,4 @@
-<!-- github.com/dhxrni -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b10,50:6b1e34,100:0d0b10&height=200&text=Shivansh%20Dharni&fontSize=46&fontColor=F1E9DA&fontAlignY=40&desc=Java%20Engineer%20%E2%86%92%20AI%20Engineer%20%C2%B7%20Reader%20of%20Books%20%26%20Lover%20of%20Art&descSize=15&descColor=C9A227&descAlignY=60&fontFamily=JetBrains+Mono" />
 
-<div align="center">
 
 <img src="hero.gif" width="70%" alt="Dark academia: candle and book" />
 
