@@ -129,18 +129,17 @@ Dehradun, India · Open to AI / ML Engineer roles
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0b10,50:6b1e34,100:0d0b10&height=3&section=header" />
 
 <h3 align="center">📖 Away From the Keyboard</h3>
+ 
 
 <div align="center">
 
 | | |
 | :-- | :-- |
-| 📚 **Reading** | Novels, literary fiction, essays. I read to understand people, which turns out to be useful for building things people use. |
-| ✍️ **Literature** | Good prose and good code share a rule: every line has to earn its place. |
+| 📚 **Reading** | Philosophy, novels, essays. I read to understand people, which turns out to be useful for building things people use. |
+| 🎬 **Cinema** | Films that stay with me longer than their runtime. Good ones are built the way good code is: nothing in the frame is accidental. |
+| ⛰️ **Nature Trails** | Now and then I disappear onto a trail. Best debugging environment I know: no notifications, just a path. |
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0b10,50:6b1e34,100:0d0b10&height=3&section=header" />
-
 <br/>
 
 <div align="center">
